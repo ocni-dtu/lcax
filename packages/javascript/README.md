@@ -34,7 +34,9 @@ cargo run --target x86_64-unknown-linux-gnu --bin export-schema > lcax.schema.js
 
 ## Install Python Dependencies
 ```bash
-pip install maturin venv
+python -m venv .venv
+source .venv/bin/activate
+pip install maturin
 ```
 
 ## Run Python Tests
