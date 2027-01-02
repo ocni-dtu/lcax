@@ -43,6 +43,10 @@ jobs:
       - name: Setup Rust
         run: rustup target add ${{ matrix.os.target }}
 
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
       - uses: PyO3/maturin-action@v1
         name: Build Python Wheel
         with:
