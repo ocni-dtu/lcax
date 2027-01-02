@@ -1,3 +1,9 @@
+## [3.8.1](https://github.com/ocni-dtu/lcax/compare/v3.8.0...v3.8.1) (2027-01-02)
+
+### Bug Fixes
+
+* **ci:** enable pyo3 generate-import-lib for Windows wheel builds ([a3755c9](https://github.com/ocni-dtu/lcax/commit/a3755c9eabe42838776122453235f55b528af3a1))
+
 ## [3.8.0](https://github.com/ocni-dtu/lcax/compare/v3.7.0...v3.8.0) (2026-09-11)
 
 ### Features
