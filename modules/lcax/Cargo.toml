@@ -42,6 +42,7 @@ docs = [
 pybindings = [
     "pyo3",
     "pyo3/extension-module",
+    "pyo3/generate-import-lib",
     "lcax_models/pybindings",
     "lcax_core/pybindings",
     "lcax_convert/pybindings",
